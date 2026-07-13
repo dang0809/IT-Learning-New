@@ -1,0 +1,7 @@
+{
+    "Auth": true,
+    "Exam": true,
+    "Document": true,
+    "Learning": true,
+    "Payment": true
+}
